@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/processed/*.csv
+models/*.pt
+models/*.joblib
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

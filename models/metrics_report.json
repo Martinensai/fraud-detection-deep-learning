@@ -1,0 +1,40 @@
+{
+  "dataset": {
+    "name": "ULB Credit Card Fraud Detection (OpenML 1597)",
+    "total_transactions": 284807,
+    "train_rows": 193668,
+    "val_rows": 34177,
+    "test_rows": 56962,
+    "test_fraud_count": 98,
+    "fraud_rate_pct": 0.172,
+    "n_features": 30
+  },
+  "autoencoder_unsupervised": {
+    "pr_auc": 0.4702,
+    "roc_auc": 0.9613,
+    "best_f1": 0.5758,
+    "best_threshold": 6.3123,
+    "recall_at_top_05pct": 0.8163,
+    "net_savings_eur": 2965.11
+  },
+  "resnet_mlp_focal_loss": {
+    "pr_auc": 0.87,
+    "roc_auc": 0.9735,
+    "best_f1": 0.8556,
+    "best_threshold": 0.6624,
+    "recall_at_top_05pct": 0.898,
+    "net_savings_eur": 5658.15
+  },
+  "hybrid_dl_ensemble": {
+    "pr_auc": 0.8702,
+    "roc_auc": 0.976,
+    "best_f1": 0.8556,
+    "best_threshold": 0.7131,
+    "recall_at_top_05pct": 0.8878,
+    "net_savings_eur": 5658.15
+  },
+  "training_curves": {
+    "ae_final_mse": 0.337994,
+    "mlp_best_val_pr_auc": 0.8273
+  }
+}
